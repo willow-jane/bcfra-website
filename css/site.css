@@ -195,6 +195,10 @@ section{padding-block:clamp(64px,9vw,112px)}
 .poster.feature .poster-art{aspect-ratio:auto;min-height:440px}
 .poster.feature .poster-title{font-size:clamp(2.6rem,5.4vw,4.4rem)}
 @media (max-width:860px){.poster.feature{grid-template-columns:1fr}.poster.feature .poster-art{min-height:300px;aspect-ratio:auto}.poster-art{aspect-ratio:auto;min-height:300px}}
+.p-cocoa .poster-art{background:#33220f url(../img/cocoa-for-a-cause.jpg) center/contain no-repeat;aspect-ratio:1100/812}
+.p-cocoa.feature .poster-art{min-height:0;aspect-ratio:1100/812}
+@media (max-width:860px){.p-cocoa.feature .poster-art{min-height:0;aspect-ratio:1100/812}}
+.p-cocoa h3{font:700 1.7rem/1.1 var(--display);color:var(--ink,inherit)}
 .p-chili .poster-art::before{background-image:url(../img/tables.jpg);filter:grayscale(1) brightness(.6)}
 .p-chili .poster-art::after{background:linear-gradient(200deg, rgba(163,40,44,.92) 25%, rgba(70,14,16,.95))}
 .tiers{display:grid;gap:8px}

@@ -218,6 +218,10 @@ section{padding-block:clamp(64px,9vw,112px)}
 .poster.feature .poster-art{aspect-ratio:auto;min-height:440px}
 .poster.feature .poster-title{font-size:clamp(2.6rem,5.4vw,4.4rem)}
 @media (max-width:860px){.poster.feature{grid-template-columns:1fr}.poster.feature .poster-art{min-height:300px;aspect-ratio:auto}.poster-art{aspect-ratio:auto;min-height:300px}}
+.p-cocoa .poster-art{background:#33220f url(../img/cocoa-for-a-cause.jpg) center/contain no-repeat;aspect-ratio:1100/812}
+.p-cocoa.feature .poster-art{min-height:0;aspect-ratio:1100/812}
+@media (max-width:860px){.p-cocoa.feature .poster-art{min-height:0;aspect-ratio:1100/812}}
+.p-cocoa h3{font:700 1.7rem/1.1 var(--display);color:var(--ink,inherit)}
 .p-chili .poster-art::before{background-image:url(../img/tables.jpg);filter:grayscale(1) brightness(.6)}
 .p-chili .poster-art::after{background:linear-gradient(200deg, rgba(163,40,44,.92) 25%, rgba(70,14,16,.95))}
 .tiers{display:grid;gap:8px}
@@ -558,6 +562,19 @@ footer{border-top:4px solid var(--gold);background:var(--band);color:var(--band-
       </div>
 
       <div class="posters">
+        <article class="poster p-cocoa feature" id="cocoa-for-a-cause" aria-labelledby="cocoa-title">
+          <div class="poster-art" role="img" aria-label="Cocoa for a Cause flyer: hot chocolate with Brazos County First Responders Association, December 7 to 9, Santa's Wonderland, 18898 Hwy 6, College Station, TX"></div>
+          <div class="poster-body">
+            <h3 id="cocoa-title">Cocoa for a Cause at Santa's Wonderland</h3>
+            <ul class="facts">
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><span>December 7 to 9, 2026</span></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg><span><a href="https://santaswonderland.com/" target="_blank" rel="noopener">Santa's Wonderland</a>, 18898 Hwy 6, College Station, TX</span></li>
+            </ul>
+            <p>Santa's Wonderland supports local nonprofits through its Cocoa for a Cause program, and these three days it's for us. Come have a hot chocolate and help us support local first responders in times of need.</p>
+            <p class="note">Thank you, Santa's Wonderland. <a href="https://www.facebook.com/BrazosCountyFirstResponders" target="_blank" rel="noopener">Announced on Facebook</a>, December 2026.</p>
+          </div>
+        </article>
+
         <article class="poster p-steak feature" id="steak-dinner" aria-labelledby="steak-title">
           <div class="poster-art">
             <div class="poster-top">
