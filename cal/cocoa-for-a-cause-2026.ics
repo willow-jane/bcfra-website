@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//BCFRA//bcfra.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cocoa-for-a-cause-2026@bcfra.com
+DTSTAMP:20261203T200000Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261210
+SUMMARY:Cocoa for a Cause: BCFRA at Santa's Wonderland
+LOCATION:Santa's Wonderland\, 18898 Hwy 6\, College Station\, TX
+DESCRIPTION:Hot cocoa sales at Santa's Wonderland Dec 7-9 go to the Brazos County First Responders Association. Details: https://bcfra.com/events
+URL:https://bcfra.com/events
+END:VEVENT
+END:VCALENDAR

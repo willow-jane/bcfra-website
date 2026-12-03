@@ -16,10 +16,10 @@ const FORMS = { remind: "https://formspree.io/f/mwllbzak", nominate: "https://fo
     else {d.closest('.count').hidden=true;}
   }
 
-  try{const pk=new URLSearchParams(location.search).get('pick'); const mp={steak:'r-steak',chili:'r-chili',bbq:'r-bbq',sponsor:'r-sponsor'}; if(pk&&mp[pk]){document.querySelectorAll('#remind-form input[name=events]').forEach(c=>c.checked=false); document.getElementById(mp[pk]).checked=true;}}catch(e){}
+  try{const pk=new URLSearchParams(location.search).get('pick'); const mp={cocoa:'r-cocoa',steak:'r-steak',chili:'r-chili',bbq:'r-bbq',sponsor:'r-sponsor'}; if(pk&&mp[pk]){document.querySelectorAll('#remind-form input[name=events]').forEach(c=>c.checked=false); document.getElementById(mp[pk]).checked=true;}}catch(e){}
   // "Remind me" buttons preselect the right checkbox
   document.querySelectorAll('[data-pick]').forEach(a=>a.addEventListener('click',()=>{
-    const map={steak:'r-steak',chili:'r-chili',bbq:'r-bbq',sponsor:'r-sponsor'};
+    const map={cocoa:'r-cocoa',steak:'r-steak',chili:'r-chili',bbq:'r-bbq',sponsor:'r-sponsor'};
     const el=document.getElementById(map[a.dataset.pick]); if(el){document.querySelectorAll('#remind-form input[name=events]').forEach(c=>c.checked=false); el.checked=true;}
     const rn=document.getElementById('r-name'); if(rn) setTimeout(()=>rn.focus({preventScroll:true}),450);
   }));
