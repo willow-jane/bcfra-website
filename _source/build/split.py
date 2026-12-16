@@ -142,9 +142,9 @@ teasers='''  <section aria-labelledby="up-title">
         <p class="lede">Steak in January, chili the morning after, brisket in the spring.</p>
       </div>
       <div class="teasers">
-        <a class="teaser t-steak" href="events.html#steak-dinner"><div class="d">JAN<b>22</b>2027</div><div><h3>4th Annual Steak Dinner</h3><p>Steak, live music, auctions, gun raffles. Boots encouraged.</p><span class="go">Details</span></div></a>
-        <a class="teaser t-chili" href="events.html#chili-cookoff"><div class="d">JAN<b>23</b>2027</div><div><h3>4th Annual Chili Cookoff</h3><p>Agency teams, one pot each. Mild is not a category.</p><span class="go">Details</span></div></a>
-        <a class="teaser t-bbq" href="events.html#bbq-cookoff"><div class="d">2027<b>TBA</b></div><div><h3>Annual BBQ Cookoff</h3><p>Badge vs. badge at St. Nick's Green. Brisket decides.</p><span class="go">Details</span></div></a>
+        <a class="teaser t-steak" href="events.html#steak-dinner"><div class="d">JAN<b>22</b>2027</div><div><h3>4th Annual Steak Dinner</h3><p>An evening of steak, live music, auctions and gun raffles. Boots encouraged.</p><span class="go">Details</span></div></a>
+        <a class="teaser t-chili" href="events.html#chili-cookoff"><div class="d">JAN<b>23</b>2027</div><div><h3>4th Annual Chili Cookoff</h3><p>Agency teams each cook one pot, and mild is not a category.</p><span class="go">Details</span></div></a>
+        <a class="teaser t-bbq" href="events.html#bbq-cookoff"><div class="d">2027<b>TBA</b></div><div><h3>Annual BBQ Cookoff</h3><p>Badge vs. badge at St. Nick's Green, where the brisket decides.</p><span class="go">Details</span></div></a>
       </div>
       <div class="more"><a class="btn btn-navy" href="events.html#reminders">Remind me</a></div>
     </div>
@@ -155,7 +155,7 @@ cta='''  <section class="cta-band" aria-label="Get involved">
     <div class="wrap cta-grid">
       <div class="cta dark">
         <h2 style="font-size:2rem">Know someone who needs help?</h2>
-        <p>If a Brazos County first responder is hurt, sick or struggling, tell us. Confidential. Self-nominations welcome.</p>
+        <p>If a Brazos County first responder is hurt, sick or struggling, tell us. Every nomination stays confidential, and you're welcome to nominate yourself.</p>
         <a class="btn btn-gold" href="nominate-someone.html">Nominate a first responder</a>
       </div>
       <div class="cta">
@@ -223,7 +223,7 @@ news_body=page_head('In the news','Local news coverage of BCFRA and the first re
 doc('news.html','In the news','Local news coverage of the Brazos County First Responders Association, its fundraisers and the first responders it has helped.',news_body)
 # Events
 doc('events.html','Steak Dinner Jan 22, Chili Cookoff Jan 23, Kurten','Steak Dinner, Chili Cookoff and BBQ Cookoff: upcoming Brazos County First Responders Association fundraisers, tickets and reminders.',
-    page_head('Come hungry.','Three fundraisers a year. Every plate funds help for first responders and scholarships for their kids.','stage.jpg')+strip_head(events)+'\n\n'+remind+'\n')
+    page_head('Come hungry.','We hold three fundraisers a year, and every plate helps fund support for first responders and scholarships for their kids.','stage.jpg')+strip_head(events)+'\n\n'+remind+'\n')
 # Nominate
 doc('nominate-someone.html','Nominate a first responder','Nominate a Brazos County first responder facing illness, injury or hardship for assistance from the BCFRA.',
     page_head('Nominate a first responder','Tell us who needs help. The board reviews every request in confidence.','speaker.jpg')+nominate.replace('<h2 id="nom-title">Nominate a first responder</h2>','<h2 id="nom-title">How it works</h2>')+'\n')
@@ -231,7 +231,7 @@ doc('nominate-someone.html','Nominate a first responder','Nominate a Brazos Coun
 doc('get-involved.html','Donate or sponsor','Donate, sponsor an event, or give an auction item to support Brazos County first responders.',
     page_head('Back them up.','Give, sponsor, or donate something worth bidding on.','tables.jpg')+strip_head(give)+'\n\n'+supporters.replace('<section class="supporters"','<section class="supporters" id="supporters"')+'\n')
 
-contact_body=page_head('Call it in.','Tickets, teams, sponsors, auction items or a plain question. A board member will reply.','group.jpg')+'''  <section aria-labelledby="ct-title">
+contact_body=page_head('Call it in.','Whether it’s about tickets, a cookoff team, sponsorship, an auction item or just a question, send a note and a board member will reply.','group.jpg')+'''  <section aria-labelledby="ct-title">
     <div class="wrap nominate-grid">
       <div>
         <h2 id="ct-title">Straight to the board</h2>

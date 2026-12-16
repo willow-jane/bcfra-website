@@ -220,6 +220,8 @@ a.sn:hover{color:var(--link);text-decoration:underline}
 .supporters .sl a{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;color:var(--muted);border:1px solid var(--line)}
 .supporters .sl a:hover{color:#fff;background:var(--blue);border-color:var(--blue)}
 .supporters .sl svg{width:15px;height:15px}
+.supporters .sup-year{font:700 1.25rem/1.2 var(--display);margin:34px 0 6px}
+.supporters .sup-tier{margin:18px 0 4px;font-size:.8rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
 
 /* reminders */
 .remind{background:var(--band);color:var(--band-ink)}
