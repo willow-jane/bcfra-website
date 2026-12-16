@@ -143,7 +143,7 @@ teasers='''  <section aria-labelledby="up-title">
       </div>
       <div class="teasers">
         <a class="teaser t-steak" href="events.html#steak-dinner"><div class="d">JAN<b>22</b>2027</div><div><h3>4th Annual Steak Dinner</h3><p>Steak, live music, auctions, gun raffles. Boots encouraged.</p><span class="go">Details</span></div></a>
-        <a class="teaser t-chili" href="events.html#chili-cookoff"><div class="d">JAN<b>23</b>2027</div><div><h3>3rd Annual Chili Cookoff</h3><p>Agency teams, one pot each. Mild is not a category.</p><span class="go">Details</span></div></a>
+        <a class="teaser t-chili" href="events.html#chili-cookoff"><div class="d">JAN<b>23</b>2027</div><div><h3>4th Annual Chili Cookoff</h3><p>Agency teams, one pot each. Mild is not a category.</p><span class="go">Details</span></div></a>
         <a class="teaser t-bbq" href="events.html#bbq-cookoff"><div class="d">2027<b>TBA</b></div><div><h3>Annual BBQ Cookoff</h3><p>Badge vs. badge at St. Nick's Green. Brisket decides.</p><span class="go">Details</span></div></a>
       </div>
       <div class="more"><a class="btn btn-navy" href="events.html#reminders">Remind me</a></div>
